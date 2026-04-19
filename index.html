@@ -1,0 +1,95 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interest Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Interest Calculator</h2>
+
+  <input type="number" id="amount" placeholder="Enter Amount (₹)">
+
+  <label>Start Date</label>
+  <div class="date-group">
+    <input type="number" id="sd" placeholder="DD" min="1" max="31">
+    <input type="number" id="sm" placeholder="MM" min="1" max="12">
+    <input type="number" id="sy" placeholder="YYYY" min="1000" max="9999">
+  </div>
+
+  <label>End Date</label>
+  <div class="date-group">
+    <input type="number" id="ed" placeholder="DD" min="1" max="31">
+    <input type="number" id="em" placeholder="MM" min="1" max="12">
+    <input type="number" id="ey" placeholder="YYYY" min="1000" max="9999">
+  </div>
+
+  <input type="number" id="rate" placeholder="Interest % per month">
+
+  <button onclick="calculate()">Calculate</button>
+
+  <div class="result" id="result" style="display:none;">
+    <p id="months"></p>
+    <p id="duration"></p>
+    <p id="interest"></p>
+    <p id="total"></p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interest Calculator</title>
+  <link rel="manifest" href="manifest.json">
+  <!-- <link rel="manifest" href="manifest.json?v=1"> -->
+  <!-- <link rel="manifest" href="./manifest.json"> -->
+  <!-- <link rel="manifest" href="manifest.json"> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Interest Calculator</h2>
+
+  <input type="number" id="amount" placeholder="Enter Amount (₹)">
+
+  <label>Start Date</label>
+  <input type="date" id="startDate">
+
+  <label>End Date</label>
+  <input type="date" id="endDate">
+
+  <input type="number" id="rate" placeholder="Interest % per month">
+
+  <button onclick="calculate()">Calculate</button>
+
+  <div class="result" id="result" style="display:none;">
+    <p id="months"></p>
+    <p id="duration"></p>
+    <p id="interest"></p>
+    <p id="total"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js')
+    .then(() => console.log("Service Worker Registered"));
+}
+</script>
+
+</body>
+</html>
